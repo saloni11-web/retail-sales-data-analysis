@@ -76,3 +76,16 @@ Top-performing products:
 Highest revenue contribution came from the Electronics and Accessories categories.
 
 ## Project Structure
+## Visualizations
+
+### Top Products by Revenue
+
+![Top Products](visuals/top_5_products.png)
+
+### Monthly Revenue Trend
+
+![Monthly Revenue](visuals/monthly_revenue.png)
+
+## Conclusion
+
+This project demonstrates the use of Python and SQL for analysing retail data and converting raw transaction data into meaningful business insights.
